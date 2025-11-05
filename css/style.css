@@ -1,0 +1,1231 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family:"font";
+  src:url(KaushanScript-Regular.ttf);
+}
+h1,
+h2,
+h3{
+  font-family: font;
+}
+
+body {
+  background-color: #01d1bf;
+}
+
+/* الصفحة الاساسية الاولى  */
+.home {
+  background: linear-gradient(to top right, #01d1bf 40%, #b11d59 100%);
+}
+/* صورة اللوجو */
+.home img {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 30px;
+}
+
+/* الناف */
+.home .home-nav .content ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+}
+.home .home-nav .content ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  padding: 6px;
+}
+/* المحتوي اللي داخل الهوم */
+.layer {
+  position: relative;
+  top: 50px;
+  color: white;
+}
+.key {
+  text-align: center;
+  color: white;
+  font-size: 25px;
+}
+
+.key::after {
+  content: "FOOD TRACK";
+  animation: ty 50s infinite;
+}
+
+@keyframes ty {
+  1% {
+    content: " F";
+  }
+
+  2% {
+    content: " FO";
+  }
+
+  3% {
+    content: " FOO";
+  }
+
+  4% {
+    content: " FOOD";
+  }
+
+  5% {
+    content: "  ";
+  }
+
+  6% {
+    content: " T";
+  }
+
+  7% {
+    content: " TR";
+  }
+
+  8% {
+    content: " TRA";
+  }
+
+  9% {
+    content: " TRAC";
+  }
+
+  10% {
+    content: " TRACK";
+  }
+
+  11% {
+    content: " TRAC";
+  }
+
+  12% {
+    content: " TRA";
+  }
+
+  13% {
+    content: " TR";
+  }
+
+  14% {
+    content: " T";
+  }
+
+  15% {
+    content: "  ";
+  }
+
+  16% {
+    content: " FOOD";
+  }
+
+  17% {
+    content: " FOO";
+  }
+  18% {
+    content: " FO";
+  }
+  19% {
+    content: " F";
+  }
+  20% {
+    content: " F";
+  }
+
+  21% {
+    content: " FO";
+  }
+
+  23% {
+    content: " FOO";
+  }
+
+  24% {
+    content: " FOOD";
+  }
+
+  25% {
+    content: "  ";
+  }
+
+  26% {
+    content: " T";
+  }
+
+  27% {
+    content: " TR";
+  }
+
+  28% {
+    content: " TRA";
+  }
+
+  29% {
+    content: " TRAC";
+  }
+
+  30% {
+    content: " TRACK";
+  }
+
+  31% {
+    content: " TRAC";
+  }
+
+  32% {
+    content: " TRA";
+  }
+
+  33% {
+    content: " TR";
+  }
+
+  34% {
+    content: " T";
+  }
+
+  35% {
+    content: "  ";
+  }
+
+  36% {
+    content: " FOOD";
+  }
+
+  37% {
+    content: " FOO";
+  }
+  38% {
+    content: " FO";
+  }
+  40% {
+    content: " F";
+  }
+  41% {
+    content: " F";
+  }
+
+  42% {
+    content: " FO";
+  }
+
+  43% {
+    content: " FOO";
+  }
+
+  44% {
+    content: " FOOD";
+  }
+
+  45% {
+    content: "  ";
+  }
+
+  46% {
+    content: " T";
+  }
+
+  47% {
+    content: " TR";
+  }
+
+  48% {
+    content: " TRA";
+  }
+
+  49% {
+    content: " TRAC";
+  }
+
+  50% {
+    content: " TRACK";
+  }
+
+  51% {
+    content: " TRAC";
+  }
+
+  52% {
+    content: " TRA";
+  }
+
+  53% {
+    content: " TR";
+  }
+
+  54% {
+    content: " T";
+  }
+
+  15% {
+    content: "  ";
+  }
+
+  56% {
+    content: " FOOD";
+  }
+
+  57% {
+    content: " FOO";
+  }
+  58% {
+    content: " FO";
+  }
+  60% {
+    content: " F";
+  }
+  61% {
+    content: " F";
+  }
+
+  62% {
+    content: " FO";
+  }
+
+  63% {
+    content: " FOO";
+  }
+
+  64% {
+    content: " FOOD";
+  }
+
+  65% {
+    content: "  ";
+  }
+
+  66% {
+    content: " T";
+  }
+
+  67% {
+    content: " TR";
+  }
+
+  68% {
+    content: " TRA";
+  }
+
+  69% {
+    content: " TRAC";
+  }
+
+  70% {
+    content: " TRACK";
+  }
+
+  71% {
+    content: " TRAC";
+  }
+
+  72% {
+    content: " TRA";
+  }
+
+  73% {
+    content: " TR";
+  }
+
+  74% {
+    content: " T";
+  }
+
+  75% {
+    content: "  ";
+  }
+
+  76% {
+    content: " FOOD";
+  }
+
+  77% {
+    content: " FOO";
+  }
+  78% {
+    content: " FO";
+  }
+  79% {
+    content: " F";
+  }
+  80% {
+    content: " F";
+  }
+
+  81% {
+    content: " FO";
+  }
+
+  82% {
+    content: " FOO";
+  }
+
+  83% {
+    content: " FOOD";
+  }
+
+  84% {
+    content: "  ";
+  }
+
+  85% {
+    content: " T";
+  }
+
+  86% {
+    content: " TR";
+  }
+
+  87% {
+    content: " TRA";
+  }
+
+  88% {
+    content: " TRAC";
+  }
+
+  89% {
+    content: " TRACK";
+  }
+
+  90% {
+    content: " TRAC";
+  }
+
+  91% {
+    content: " TRA";
+  }
+
+  92% {
+    content: " TR";
+  }
+
+  93% {
+    content: " T";
+  }
+
+  94% {
+    content: "  ";
+  }
+
+  95% {
+    content: " FOOD";
+  }
+
+  96% {
+    content: " FOO";
+  }
+  97% {
+    content: " FO";
+  }
+  98% {
+    content: " F";
+  }
+}
+/* <!-- <h1>Food Track</h1> lllllllllllllllllllllllllllllllllllllllllllllll--> */
+
+/* العنوان الهوم  */
+.layer h1 {
+  font-size: 100px;
+  margin-bottom: 20px;
+  opacity: 0.3;
+}
+/* المحتوي اللي داخل الهوم */
+.layer .content2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.layer .content2 .content-1 {
+  width: 50%;
+}
+.layer .content2 .content-1 h2 {
+  font-size: 100px;
+  margin-left: 100px;
+}
+.layer .content2 .content-1 hr {
+  font-size: 100px;
+  margin-left: 230px;
+  width: 20%;
+  margin-bottom: 20px;
+  height: 5px;
+  background-color: white;
+}
+/* الابيجراف الاول بتاع صفحة الهوم */
+.layer .content2 .content-1 .p_22 {
+  font-size: 20px;
+  margin-left: 50px;
+}
+/* الابيجراف الثاني بتاع صفحة الهوم */
+.layer .content2 .content-1 .p_33 {
+  font-size: 20px;
+  margin-left: 100px;
+  opacity: 0.5;
+  margin-top: 20px;
+}
+/* صورة السيارة */
+.layer .content2 .img_track img {
+  width: 100%;
+}
+
+/* السكشن الثاني */
+.img_ic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: nowrap;
+  margin-bottom: 200px;
+}
+/* الصور */
+.img_ic .img_ic_1 {
+  width: 300px;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
+  border: #087c723a solid 2px;
+}
+.img_ic .img_ic_1:hover {
+  background-color: #01C0AF;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  transform: scale(1.02);
+}
+/* النص اللي تحت الصور  */
+.img_ic .img_ic_1 p {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: white;
+  opacity: 0.8;
+}
+.img_ic .img_ic_1 h3 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: white;
+}
+/* الدف الكلال اللي قصاد الاربع صور  */
+.ic_4 .img_ic .text h2 {
+  font-size: 80px;
+  margin-bottom: 10px;
+  color: white;
+  margin-left: 50px;
+}
+/* hr */
+.ic_4 .img_ic .text hr {
+  font-size: 100px;
+  width: 35%;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  margin-left: 100px;
+  height: 5px;
+  background-color: white;
+}
+.ic_4 .img_ic .text p {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.856);
+  opacity: 0.5;
+}
+/* السكشن الثالث  */
+/* .menu{
+  margin-top: 100px;
+  margin-bottom: 100px;
+  } */
+.menu h2 {
+  font-size: 100px;
+  margin-bottom: 20px;
+  color: white;
+  text-align: center;
+}
+.menu hr {
+  font-size: 100px;
+  width: 10%;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  margin-left: 45%;
+  height: 5px;
+  background-color: white;
+}
+.menu p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  color: white;
+  text-align: center;
+  opacity: 0.8;
+}
+/* المنتجات */
+.menu .prodect_all {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 200px;
+}
+/* اول مجموعة  */
+.menu .prodect_all .product_1 {
+  width: 40%;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
+  border: #087c723a solid 2px;
+}
+/* اول منتج فى المجموعة */
+.menu .prodect_all .product_1 .product_1_1 {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  margin: 20px;
+}
+.menu .prodect_all .product_1 .product_1_1 h2 {
+  font-size: 50px;
+  color: white;
+  margin-left: 90px;
+  opacity: 0.8;
+}
+.menu .prodect_all .product_1 .product_1_1 .hr {
+  width: 100px;
+  height: 5px;
+  background-color: white;
+  font-size: 30px;
+  color: white;
+}
+.menu .prodect_all .product_1 .ic1 {
+  display: flex;
+  margin-bottom: 50px;
+  border-bottom: 2px solid #087c723a;
+}
+.menu .prodect_all .product_1 .ic1 .ic1_111 {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+.menu .prodect_all .product_1 .ic1 .ic1_1img {
+  margin-right: 30px;
+  margin-left: 20%;
+}
+.menu .prodect_all .product_1 .ic1 .ic1_1img img {
+  /* width:200px; */
+}
+
+/*  */
+.menu .prodect_all .product_1 .ic1 .ic1_1text h3 {
+  color: white;
+  font-size: 30px;
+}
+.menu .prodect_all .product_1 .ic1 .ic1_1text p {
+  color: white;
+  font-size: 20px;
+  opacity: 0.5;
+}
+.menu .prodect_all .product_1 .ic1 .ic1_1text span {
+  color: white;
+  font-size: 30px;
+  opacity: 0.8;
+}
+/* الهافر */
+.menu .prodect_all .product_1:hover {
+  background-color: #01C0AF;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  transform: scale(1.02);
+}
+
+/* السكشن الرابع  */
+.contact_text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+}
+.contact_text .text_a {
+  margin-left: 200px;
+}
+.contact_text .text_a h2 {
+  font-size: 100px;
+  color: white;
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+.contact_text .text_a .hr_a {
+  width: 100px;
+  height: 5px;
+  background-color: white;
+  font-size: 30px;
+  color: white;
+  margin-left: 40%;
+}
+.contact_text .text_b {
+  margin-left: 100px;
+}
+/* النص الثانى */
+.contact_text .text_b h2 {
+  font-size: 50px;
+  color: white;
+  margin-bottom: 20px;
+}
+.contact_text .text_b .p_a {
+  font-size: 20px;
+  color: white;
+  opacity: 0.8;
+}
+/* ifrem */
+#map {
+  margin-bottom: 100px;
+}
+/* السكشن الخامس */
+.about .about_all {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 200px;
+}
+/* اول بوكس  */
+.about .about_all .about_1 {
+  width: 22%;
+  margin-left: 30px;
+}
+/* الخط اللي فى لااول */
+.about .about_all .about_hr {
+  width: 200px;
+  height: 2px;
+  background-color: white;
+  font-size: 30px;
+  color: white;
+  margin-bottom: 35px;
+}
+/* النص اللي تحت الخط  */
+.about .about_all .about_1 h4 {
+  width: 200px;
+  height: 2px;
+  font-size: 25px;
+  color: white;
+  padding-bottom: 30px;
+  opacity: 0.9;
+}
+/* h3 اللي تحت الخط  */
+.about .about_all .about_1 h3 {
+  width: 200px;
+  height: 2px;
+  font-size: 25px;
+  color: white;
+  padding-bottom: 60px;
+  margin-top: 20px;
+}
+/* الخط اللي تحتية */
+.about .about_all .about_hr2 {
+  width: 50px;
+  height: 3px;
+  background-color: #087c723a;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+/*  */
+.about .about_all .about_1 i {
+  font-size: 15px;
+  color: white;
+  opacity: 0.5;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  color: rgba(9, 82, 57, 0.795);
+}
+
+/* السكشن السادس */
+.photo {
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+.photo .img {
+  margin-right: 50px;
+  margin-left: 70px;
+  margin-bottom: 100px;
+}
+.photo .img_text h2 {
+  font-size: 150px;
+  margin-bottom: 20px;
+}
+.photo .img_text .img_hr {
+  width: 200px;
+  height: 5px;
+  background-color: white;
+  font-size: 30px;
+  color: white;
+  margin-left: 10%;
+  margin-bottom: 30px;
+}
+.photo .img_text p {
+  font-size: 20px;
+  color: white;
+  line-height: 2;
+  opacity: 0.8;
+}
+/* السكشن السابع */
+.input {
+  height: 120vh;
+}
+.input .input_hr {
+  width: 1000px;
+  height: 3px;
+  background-color: white;
+  font-size: 30px;
+  color: white;
+  margin-left: 15%;
+  margin-bottom: 5%;
+  margin-top: 5%;
+}
+.input .input_all {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 100px;
+}
+.input .input_all .input_text {
+  margin-right: 50px;
+  margin-left: 120px;
+}
+.input .input_all .input_text h2 {
+  font-size: 150px;
+  margin-bottom: 20px;
+  color: white;
+}
+.input .input_all .input_text .inputhr {
+  width: 100px;
+  height: 4px;
+  background-color: rgb(255, 255, 255);
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+.input .input_all .input_text p {
+  font-size: 30px;
+  color: white;
+  margin-bottom: 30px;
+  opacity: 0.5;
+}
+/*  */
+/* بداية الفورم  */
+
+.input .input_all .contact .form_1 {
+  display: block;
+  margin-top: 50px;
+}
+.input .input_all .contact .form_1 input {
+  width: 90%;
+  height: 50px;
+  margin-bottom: 20px;
+  color: white;
+  margin-right: 20px;
+  background: transparent;
+}
+.input .input_all .contact .form_1 textarea {
+  background: transparent;
+}
+.input .input_all .contact .form_1 button {
+  width: 90%;
+  height: 50px;
+  margin-bottom: 20px;
+  color: white;
+  margin-top: 20px;
+  background: transparent;
+}
+.input .input_all .contact .form_1 button a {
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+}
+/* سكشن الفوتر */
+.footer {
+  width: 100%;
+  height: 90vh;
+  background-color: #b11d59;
+  color: white;
+  text-align: center;
+}
+.footer img {
+  position: relative;
+  left: 150px;
+  top: -80px;
+  transform: translateX(-50%);
+  margin-bottom: 30px;
+}
+.footer h3 {
+  font-size: 50px;
+  margin-bottom: 30px;
+  color: white;
+}
+.footer p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  opacity: 0.5;
+  color: white;
+}
+.footer i {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: white;
+  padding: 30px;
+  opacity: 0.5;
+}
+
+.footer .copy {
+  font-size: 20px;
+  margin-top: 30px;
+  opacity: 0.5;
+  color: white;
+}
+/* المديا كويري */
+/* للموبايل  */
+@media (max-width: 768px) {
+
+  /* اللوجو */
+  .home img {
+    width: 150px;
+  } 
+
+  /* الناف */
+  .home .home-nav .content ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .home .home-nav .content ul li a {
+    font-size: 18px;
+  }
+
+  /* محتوى الهوم */
+  .layer .content2 {
+    flex-direction: column;
+    text-align: center;
+  }
+  .layer .content2 .content-1 {
+    width: 100%;
+  }
+  .layer .content2 .content-1 h2 {
+    margin-left: 25px;
+  }
+  .layer .content2 .content-1 hr {
+    margin: 20px auto;
+
+  }
+  .layer .content2 .img_track img {
+    width: 90%;
+    margin-bottom:80px;
+
+  }
+
+  /* السكشن الثاني (المنتجات) */
+  /* دف الصورالاربعة */
+  .img_ic {
+    flex-wrap: wrap;
+  }
+  .img_ic .img_ic_1 {
+    width: 100%;
+  }
+  /* الدف اللي جنب الصور الاربع */
+  .ic_4 .img_ic .text h2 {
+    font-size: 50px;
+    text-align: center;
+    margin: 20px 0;
+  }
+  .ic_4 .img_ic .text hr {
+    margin: 20px auto;
+    width: 30%;
+  }
+  .ic_4 .img_ic .text p {
+    padding:15px 25px;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: -100px;
+  }
+/* السكشن الثالث */
+  /* المينيو */
+  .menu h2 {
+    font-size: 50px;
+  }
+  .menu .prodect_all {
+    flex-direction: column;
+    align-items: center;
+  }
+  .menu .prodect_all .product_1 {
+    width: 90%;
+  }
+
+  /* السكشن الرابع */
+  .contact_text {
+    flex-direction: column;
+    position: relative;
+
+  }
+  .contact_text .text_a h2 {
+    font-size: 50px;
+    margin-left:50px;
+    position: absolute;
+    left: 20px;
+    top:0%;
+    transform: translateY(-95%);
+    margin-bottom:90%;
+  }
+  /* خط اللوكيشن */
+  .contact_text .text_a .hr_a {
+    margin: 50px auto;
+    margin-left: -200px;
+  }
+  .contact_text .text_b  {
+    font-size:20px;
+    margin-left: 50px;
+
+  }
+  .contact_text .text_b h2 {
+    font-size:25px;
+    margin-left:20px;
+
+  }
+  .contact_text .img img {
+  }
+  /* السكشن الخامس */
+  .about .about_all {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about .about_all .about_1 .about_hr  {
+    margin-left:130px;
+  }
+  .about .about_all .about_1 h4  {
+    margin-left:130px;
+  }
+  .about .about_all .about_1 h3 {
+    margin-left:130px;
+  }
+  .about .about_all .about_1 .about_hr2 {
+    margin-left:205px;
+  }
+  .about .about_all .about_1 i {
+    margin-left:-40px;
+  }
+  .about .about_all .about_1 {
+    width: 100%;
+
+  }
+
+  /* لابوات*/
+  .photo {
+    flex-direction: column;
+    text-align: center;
+  }
+  .photo .img img {
+    width: 90%;
+    margin-bottom: 50px;
+  }
+  .photo .img_text h2 {
+    font-size: 60px;
+    margin-top: -100px;
+  }
+  .photo .img_text .img_hr {
+    width: 30%;
+    margin-left: 170px;
+    }
+    /* السكشن السابع  */
+    .input {
+      margin-top:100px;
+    }
+     .input .input_all{
+    width:100%;
+    }
+     .input .input_hr{
+    width:100%;
+    }
+     .input .input_all .input_text h2 {
+      font-size: 60px;
+      margin-left: -60px;
+    }
+     .input .input_all .input_text .inputhr {
+    width: 56%;
+    margin-left:40px;
+    }
+     .input .input_all .input_text p {
+    margin-left:-20px;
+    }
+     .input .input_all .input_text i {
+    margin-left:-60px;
+    }
+
+  /* الفورم */
+  .input {
+    height: auto;
+  }
+  .input .input_hr {
+    width: 80%;
+    margin: 20px auto;
+  }
+  .input .input_all {
+    flex-direction: column;
+    text-align: center;
+  }
+  .input .input_all .input_text h2 {
+    font-size: 60px;
+  }
+  .input .input_all .contact .form_1 input,
+  .input .input_all .contact .form_1 textarea,
+  .input .input_all .contact .form_1 button {
+    width: 100%;
+  }
+
+  /* الفوتر */
+  .footer {
+    height: auto;
+    padding: 30px 10px;
+  }
+  .footer img {
+    left:-60px;
+    top:-80px;
+    transform: translateX(50%);
+    width: 150px;
+  }
+}
+
+/* للتابلت */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  .layer .content2 {
+    flex-direction: column;
+    text-align: center;
+  }
+  .layer .content2 .content-1 h2 {
+    font-size: 70px;
+    margin-left: -15px;
+  }
+  .layer .content2 .content-1 hr {
+    margin-left: 33%;
+    width: 30%;
+  }
+/* السكشن الثاني الاربع صور */
+  .img_ic {
+    flex-wrap: wrap;
+  }
+  .img_ic .img_ic_1 {
+    width: 45%;
+    margin-top: 40px;
+  }
+  .img_ic .text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 40px;
+  }
+  .ic_4 .img_ic .text hr{
+    margin-left:350px;
+  }
+  .ic_4 .img_ic .text p{
+    font-size: 40px;
+    margin: 10px;
+    margin-bottom: -90px;
+  }
+/* السكشن الثالث المنيو */
+  .menu .prodect_all .product_1 {
+    width: 45%;
+  }
+  
+  .contact_text {
+    flex-direction: column;
+    text-align: center;
+  }
+/* السكشن الرابع اللوكيشن */
+.contact_text{
+  flex-direction: row;
+  text-align: center;
+}
+.contact_text .text_a {
+  margin-left: 100px;
+}
+.contact_text .text_b h2  {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* السكشن السادس الابوت */
+
+  .photo {
+    flex-direction:row;
+    text-align: center;
+    margin-top: -100px;
+  }
+  .photo .img {
+    margin-top: 150px;
+  }
+  .photo .img_text h2{
+    font-size: 70px;
+    margin-left: -500px;
+  }
+  .photo .img_text .img_hr{
+    width: 30%;
+    margin-left:-90px;
+  }
+  .photo .img_text p{
+    font-size: 20px;
+  }
+/* السكشن السابع */
+  .input {
+    height: auto;
+  }
+  .input .input_hr {
+    width: 60%;
+    margin: 20px auto;
+  }
+  .input .input_all {
+    flex-direction: column;
+    text-align: center;
+  }
+  .input .input_all .input_text h2 {
+    font-size: 60px;
+  }
+  .input .input_all .input_text .inputhr {
+    font-size: 60px;
+    margin-left: 370px;
+  }
+  .input .input_all .contact .form_1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .input .input_all .contact .form_1 input
+ {
+    display: flex;
+    flex-direction: row;
+    width:45%;
+    margin-left: 20px;
+  }
+  .input .input_all .contact .form_1 textarea {
+    display: flex;
+    flex-direction: row;
+    width:45%;
+    margin-left: 20px;
+    height:50px;
+  }
+  .input .input_all .contact .form_1 button {
+    flex-direction: row;
+    width:45%;
+    margin-left: 40px;
+    margin-top: -1px;
+  }
+  .input .input_all .contact .form_1 button a {
+    display: flex;
+    flex-direction: row;
+    width:45%;
+    padding-left:170px;
+
+  }
+
+
+
+
+
+
+
+
+
+
+}
+
